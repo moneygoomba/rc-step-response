@@ -1,0 +1,9 @@
+* Lab 01 - 5 V step into a 1 kOhm / 1 uF RC circuit
+Vstep in 0 PULSE(0 5 0 1n 1n 100m 200m)
+R1 in out 1k
+C1 out 0 1u
+.tran 0 5m 0 10u
+.save V(out)
+.meas tran v_at_1ms FIND V(out) AT=1m
+.meas tran v_at_5ms FIND V(out) AT=5m
+.end
